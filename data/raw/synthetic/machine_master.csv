@@ -1,0 +1,37 @@
+machine_id,machine_name,line_id,source_type
+M-101,Single needle lockstitch #1,L01,synthetic
+M-102,Single needle lockstitch #2,L01,synthetic
+M-103,Single needle lockstitch #3,L01,synthetic
+M-104,Overlock 4-thread #4,L01,synthetic
+M-105,Fusing press #5,L01,synthetic
+M-106,Overlock 4-thread #6,L01,synthetic
+M-201,Fusing press #1,L02,synthetic
+M-202,Buttonhole #2,L02,synthetic
+M-203,Bartack #3,L02,synthetic
+M-204,Single needle lockstitch #4,L02,synthetic
+M-205,Buttonhole #5,L02,synthetic
+M-206,Buttonhole #6,L02,synthetic
+M-301,Bartack #1,L03,synthetic
+M-302,Buttonhole #2,L03,synthetic
+M-303,Bartack #3,L03,synthetic
+M-304,Flatlock #4,L03,synthetic
+M-305,Bartack #5,L03,synthetic
+M-306,Single needle lockstitch #6,L03,synthetic
+M-401,Fusing press #1,L04,synthetic
+M-402,Fusing press #2,L04,synthetic
+M-403,Single needle lockstitch #3,L04,synthetic
+M-404,Fusing press #4,L04,synthetic
+M-405,Bartack #5,L04,synthetic
+M-406,Flatlock #6,L04,synthetic
+M-501,Fusing press #1,L05,synthetic
+M-502,Flatlock #2,L05,synthetic
+M-503,Single needle lockstitch #3,L05,synthetic
+M-504,Flatlock #4,L05,synthetic
+M-505,Buttonhole #5,L05,synthetic
+M-506,Overlock 4-thread #6,L05,synthetic
+M-601,Buttonhole #1,L06,synthetic
+M-602,Single needle lockstitch #2,L06,synthetic
+M-603,Fusing press #3,L06,synthetic
+M-604,Fusing press #4,L06,synthetic
+M-605,Flatlock #5,L06,synthetic
+M-606,Bartack #6,L06,synthetic

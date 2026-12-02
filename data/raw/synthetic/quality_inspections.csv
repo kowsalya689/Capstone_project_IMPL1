@@ -1,0 +1,75 @@
+inspection_id,inspection_date,order_id,style_id,inspected_quantity,accepted_quantity,rejected_quantity,rework_quantity,defect_type,inspection_result,inspection_rule_version,inspector_role,source_type
+QI-00001,2026-10-26,ORD-1011,ST-106,350,336,7,7,open seam,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00002,2026-10-27,ORD-1006,ST-107,130,119,10,1,loose thread,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00003,2026-10-27,ORD-1016,ST-104,400,393,2,5,loose thread,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00004,2026-10-27,ORD-1021,ST-103,380,370,1,9,open seam,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00005,2026-10-27,ORD-1026,ST-107,290,269,14,7,missing label,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00006,2026-10-28,ORD-1006,ST-107,200,189,6,5,skipped stitch,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00007,2026-10-28,ORD-1026,ST-107,390,355,31,4,shade variation,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00008,2026-10-29,ORD-1021,ST-103,100,94,1,5,,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00009,2026-10-29,ORD-1026,ST-107,220,207,6,7,open seam,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00010,2026-10-30,ORD-1001,ST-105,110,108,1,1,broken stitch,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00011,2026-10-30,ORD-1006,ST-107,180,171,1,8,skipped stitch,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00012,2026-10-30,ORD-1011,ST-106,190,187,0,3,broken stitch,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00013,2026-10-30,ORD-1016,ST-104,200,197,1,2,wrong measurement,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00014,2026-10-30,ORD-1026,ST-107,390,369,1,20,wrong measurement,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00015,2026-10-30,ORD-1027,ST-105,200,188,2,10,loose thread,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00016,2026-10-31,ORD-1001,ST-105,280,262,8,10,wrong measurement,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00017,2026-10-31,ORD-1006,ST-107,300,289,1,10,oil stain,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00018,2026-11-02,ORD-1001,ST-105,240,215,19,6,shade variation,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00019,2026-11-02,ORD-1006,ST-107,210,204,4,2,skipped stitch,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00020,2026-11-02,ORD-1016,ST-104,250,234,12,4,broken stitch,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00021,2026-11-02,ORD-1021,ST-103,300,294,3,3,loose thread,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00022,2026-11-03,ORD-1007,ST-105,370,320,29,21,open seam,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00023,2026-11-03,ORD-1016,ST-104,220,193,17,10,open seam,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00024,2026-11-03,ORD-1021,ST-103,300,267,24,9,puckering,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00025,2026-11-04,ORD-1002,ST-102,320,288,16,16,open seam,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00026,2026-11-04,ORD-1012,ST-108,400,366,12,22,oil stain,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00027,2026-11-04,ORD-1016,ST-104,220,201,11,8,open seam,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00028,2026-11-05,ORD-1002,ST-102,230,216,1,13,oil stain,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00029,2026-11-05,ORD-1007,ST-105,210,202,2,6,skipped stitch,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00030,2026-11-05,ORD-1017,ST-108,180,170,1,9,missing label,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00031,2026-11-05,ORD-1022,ST-104,130,128,0,2,loose thread,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00032,2026-11-06,ORD-1002,ST-102,280,267,8,5,skipped stitch,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00033,2026-11-06,ORD-1012,ST-108,210,197,4,9,puckering,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00034,2026-11-07,ORD-1002,ST-102,110,104,1,5,puckering,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00035,2026-11-07,ORD-1007,ST-105,340,307,27,6,puckering,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00036,2026-11-07,ORD-1017,ST-108,150,140,4,6,puckering,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00037,2026-11-07,ORD-1022,ST-104,290,278,2,10,puckering,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00038,2026-11-09,ORD-1008,ST-103,310,277,24,9,missing label,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00039,2026-11-09,ORD-1017,ST-108,220,207,11,2,open seam,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00040,2026-11-09,ORD-1027,ST-105,330,316,3,11,wrong measurement,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00041,2026-11-09,ORD-1028,ST-105,290,273,5,12,loose thread,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00042,2026-11-10,ORD-1012,ST-108,320,282,25,13,puckering,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00043,2026-11-11,ORD-1008,ST-103,390,369,1,20,missing label,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00044,2026-11-11,ORD-1013,ST-102,400,359,20,21,skipped stitch,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00045,2026-11-11,ORD-1018,ST-103,270,260,1,9,open seam,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00046,2026-11-11,ORD-1023,ST-104,400,349,32,19,shade variation,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00047,2026-11-11,ORD-1028,ST-105,300,278,15,7,shade variation,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00048,2026-11-12,ORD-1003,ST-102,110,106,1,3,loose thread,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00049,2026-11-12,ORD-1008,ST-103,370,342,7,21,open seam,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00050,2026-11-12,ORD-1013,ST-102,240,234,2,4,broken stitch,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00051,2026-11-12,ORD-1028,ST-105,400,374,12,14,oil stain,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00052,2026-11-13,ORD-1008,ST-103,380,356,7,17,wrong measurement,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00053,2026-11-13,ORD-1028,ST-105,260,256,1,3,open seam,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00054,2026-11-14,ORD-1013,ST-102,280,266,5,9,broken stitch,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00055,2026-11-16,ORD-1003,ST-102,310,304,3,3,skipped stitch,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00056,2026-11-16,ORD-1008,ST-103,260,233,13,14,broken stitch,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00057,2026-11-16,ORD-1013,ST-102,220,204,4,12,loose thread,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00058,2026-11-16,ORD-1023,ST-104,270,260,5,5,shade variation,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00059,2026-11-16,ORD-1029,ST-107,270,243,21,6,skipped stitch,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00060,2026-11-17,ORD-1003,ST-102,340,329,3,8,shade variation,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00061,2026-11-17,ORD-1013,ST-102,130,118,6,6,oil stain,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00062,2026-11-17,ORD-1018,ST-103,230,216,4,10,skipped stitch,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00063,2026-11-17,ORD-1023,ST-104,300,281,9,10,oil stain,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00064,2026-11-18,ORD-1003,ST-102,390,375,3,12,open seam,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00065,2026-11-18,ORD-1008,ST-103,330,307,6,17,broken stitch,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00066,2026-11-18,ORD-1013,ST-102,300,275,15,10,open seam,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00067,2026-11-18,ORD-1018,ST-103,240,216,19,5,open seam,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00068,2026-11-18,ORD-1023,ST-104,290,252,23,15,wrong measurement,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00069,2026-11-18,ORD-1029,ST-107,200,196,2,2,wrong measurement,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00070,2026-11-19,ORD-1009,ST-105,190,184,1,5,missing label,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00071,2026-11-19,ORD-1014,ST-106,240,207,19,14,puckering,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00072,2026-11-19,ORD-1023,ST-104,240,218,12,10,skipped stitch,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00073,2026-11-19,ORD-1029,ST-107,270,264,2,4,missing label,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic
+QI-00074,2026-11-20,ORD-1014,ST-106,100,90,8,2,skipped stitch,REVIEW_REQUIRED,none-approved,quality_inspector,synthetic

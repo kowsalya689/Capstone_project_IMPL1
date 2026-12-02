@@ -1,0 +1,11 @@
+supplier_id,supplier_name_or_code,material_or_service,lead_time_days,delivery_status,source_type
+SUP-001,SUPPLIER-A,Cotton jersey fabric,10,ON_TIME,synthetic
+SUP-002,SUPPLIER-B,Denim fabric,5,DELAYED,synthetic
+SUP-003,SUPPLIER-C,Poly-cotton twill,10,ON_TIME,synthetic
+SUP-004,SUPPLIER-D,Sewing thread,14,ON_TIME,synthetic
+SUP-005,SUPPLIER-E,Zippers,5,ON_TIME,synthetic
+SUP-006,SUPPLIER-F,Buttons,7,DELAYED,synthetic
+SUP-007,SUPPLIER-G,Labels,5,ON_TIME,synthetic
+SUP-008,SUPPLIER-H,Packing material,21,ON_TIME,synthetic
+SUP-009,SUPPLIER-I,Machine spares,21,DELAYED,synthetic
+SUP-010,SUPPLIER-J,Needle supply,5,ON_TIME,synthetic

@@ -1,0 +1,201 @@
+transaction_id,transaction_date,item_name,opening_quantity,received_quantity,consumed_quantity,closing_quantity,unit,reorder_level,source_type
+IT-00001,2026-10-29,Cotton jersey fabric,3203,1982,476,4709,meter,1500,synthetic
+IT-00002,2026-10-30,Cotton jersey fabric,4709,0,310,4399,meter,1500,synthetic
+IT-00003,2026-10-31,Cotton jersey fabric,4399,0,431,3968,meter,1500,synthetic
+IT-00004,2026-11-02,Cotton jersey fabric,3968,0,502,3466,meter,1500,synthetic
+IT-00005,2026-11-03,Cotton jersey fabric,3466,0,446,3020,meter,1500,synthetic
+IT-00006,2026-11-04,Cotton jersey fabric,3020,2072,452,4640,meter,1500,synthetic
+IT-00007,2026-11-05,Cotton jersey fabric,4640,1526,435,5731,meter,1500,synthetic
+IT-00008,2026-11-06,Cotton jersey fabric,5731,0,466,5265,meter,1500,synthetic
+IT-00009,2026-11-07,Cotton jersey fabric,5265,0,326,4939,meter,1500,synthetic
+IT-00010,2026-11-09,Cotton jersey fabric,4939,0,300,4639,meter,1500,synthetic
+IT-00011,2026-11-10,Cotton jersey fabric,4639,0,344,4295,meter,1500,synthetic
+IT-00012,2026-11-11,Cotton jersey fabric,4295,0,387,3908,meter,1500,synthetic
+IT-00013,2026-11-12,Cotton jersey fabric,3908,895,345,4458,meter,1500,synthetic
+IT-00014,2026-11-13,Cotton jersey fabric,4458,0,343,4115,meter,1500,synthetic
+IT-00015,2026-11-14,Cotton jersey fabric,4115,0,323,3792,meter,1500,synthetic
+IT-00016,2026-11-16,Cotton jersey fabric,3792,0,465,3327,meter,1500,synthetic
+IT-00017,2026-11-17,Cotton jersey fabric,3327,0,415,2912,meter,1500,synthetic
+IT-00018,2026-11-18,Cotton jersey fabric,2912,0,343,2569,meter,1500,synthetic
+IT-00019,2026-11-19,Cotton jersey fabric,2569,0,380,2189,meter,1500,synthetic
+IT-00020,2026-11-20,Cotton jersey fabric,2189,1378,425,3142,meter,1500,synthetic
+IT-00021,2026-10-29,Denim fabric,1998,1178,261,2915,meter,1200,synthetic
+IT-00022,2026-10-30,Denim fabric,2915,886,327,3474,meter,1200,synthetic
+IT-00023,2026-10-31,Denim fabric,3474,0,271,3203,meter,1200,synthetic
+IT-00024,2026-11-02,Denim fabric,3203,0,323,2880,meter,1200,synthetic
+IT-00025,2026-11-03,Denim fabric,2880,1236,255,3861,meter,1200,synthetic
+IT-00026,2026-11-04,Denim fabric,3861,1106,347,4620,meter,1200,synthetic
+IT-00027,2026-11-05,Denim fabric,4620,0,293,4327,meter,1200,synthetic
+IT-00028,2026-11-06,Denim fabric,4327,0,248,4079,meter,1200,synthetic
+IT-00029,2026-11-07,Denim fabric,4079,0,348,3731,meter,1200,synthetic
+IT-00030,2026-11-09,Denim fabric,3731,0,290,3441,meter,1200,synthetic
+IT-00031,2026-11-10,Denim fabric,3441,0,250,3191,meter,1200,synthetic
+IT-00032,2026-11-11,Denim fabric,3191,0,341,2850,meter,1200,synthetic
+IT-00033,2026-11-12,Denim fabric,2850,0,281,2569,meter,1200,synthetic
+IT-00034,2026-11-13,Denim fabric,2569,0,255,2314,meter,1200,synthetic
+IT-00035,2026-11-14,Denim fabric,2314,0,350,1964,meter,1200,synthetic
+IT-00036,2026-11-16,Denim fabric,1964,0,322,1642,meter,1200,synthetic
+IT-00037,2026-11-17,Denim fabric,1642,1233,314,2561,meter,1200,synthetic
+IT-00038,2026-11-18,Denim fabric,2561,0,347,2214,meter,1200,synthetic
+IT-00039,2026-11-19,Denim fabric,2214,0,267,1947,meter,1200,synthetic
+IT-00040,2026-11-20,Denim fabric,1947,923,2210,660,meter,1200,synthetic
+IT-00041,2026-10-29,Poly-cotton twill,2252,0,275,1977,meter,1000,synthetic
+IT-00042,2026-10-30,Poly-cotton twill,1977,778,289,2466,meter,1000,synthetic
+IT-00043,2026-10-31,Poly-cotton twill,2466,0,180,2286,meter,1000,synthetic
+IT-00044,2026-11-02,Poly-cotton twill,2286,914,177,3023,meter,1000,synthetic
+IT-00045,2026-11-03,Poly-cotton twill,3023,0,211,2812,meter,1000,synthetic
+IT-00046,2026-11-04,Poly-cotton twill,2812,1125,222,3715,meter,1000,synthetic
+IT-00047,2026-11-05,Poly-cotton twill,3715,0,243,3472,meter,1000,synthetic
+IT-00048,2026-11-06,Poly-cotton twill,3472,1116,207,4381,meter,1000,synthetic
+IT-00049,2026-11-07,Poly-cotton twill,4381,0,232,4149,meter,1000,synthetic
+IT-00050,2026-11-09,Poly-cotton twill,4149,1040,196,4993,meter,1000,synthetic
+IT-00051,2026-11-10,Poly-cotton twill,4993,0,198,4795,meter,1000,synthetic
+IT-00052,2026-11-11,Poly-cotton twill,4795,0,240,4555,meter,1000,synthetic
+IT-00053,2026-11-12,Poly-cotton twill,4555,0,293,4262,meter,1000,synthetic
+IT-00054,2026-11-13,Poly-cotton twill,4262,0,226,4036,meter,1000,synthetic
+IT-00055,2026-11-14,Poly-cotton twill,4036,0,183,3853,meter,1000,synthetic
+IT-00056,2026-11-16,Poly-cotton twill,3853,779,238,4394,meter,1000,synthetic
+IT-00057,2026-11-17,Poly-cotton twill,4394,511,257,4648,meter,1000,synthetic
+IT-00058,2026-11-18,Poly-cotton twill,4648,0,176,4472,meter,1000,synthetic
+IT-00059,2026-11-19,Poly-cotton twill,4472,715,241,4946,meter,1000,synthetic
+IT-00060,2026-11-20,Poly-cotton twill,4946,0,275,4671,meter,1000,synthetic
+IT-00061,2026-10-29,Sewing thread - white,577,0,38,539,cone,200,synthetic
+IT-00062,2026-10-30,Sewing thread - white,539,112,44,607,cone,200,synthetic
+IT-00063,2026-10-31,Sewing thread - white,607,195,29,773,cone,200,synthetic
+IT-00064,2026-11-02,Sewing thread - white,773,0,39,734,cone,200,synthetic
+IT-00065,2026-11-03,Sewing thread - white,734,0,33,701,cone,200,synthetic
+IT-00066,2026-11-04,Sewing thread - white,701,0,41,660,cone,200,synthetic
+IT-00067,2026-11-05,Sewing thread - white,660,125,29,756,cone,200,synthetic
+IT-00068,2026-11-06,Sewing thread - white,756,0,29,727,cone,200,synthetic
+IT-00069,2026-11-07,Sewing thread - white,727,0,29,698,cone,200,synthetic
+IT-00070,2026-11-09,Sewing thread - white,698,0,39,659,cone,200,synthetic
+IT-00071,2026-11-10,Sewing thread - white,659,0,45,614,cone,200,synthetic
+IT-00072,2026-11-11,Sewing thread - white,614,184,32,766,cone,200,synthetic
+IT-00073,2026-11-12,Sewing thread - white,766,0,33,733,cone,200,synthetic
+IT-00074,2026-11-13,Sewing thread - white,733,0,45,688,cone,200,synthetic
+IT-00075,2026-11-14,Sewing thread - white,688,0,31,657,cone,200,synthetic
+IT-00076,2026-11-16,Sewing thread - white,657,150,47,760,cone,200,synthetic
+IT-00077,2026-11-17,Sewing thread - white,760,0,46,714,cone,200,synthetic
+IT-00078,2026-11-18,Sewing thread - white,714,0,39,675,cone,200,synthetic
+IT-00079,2026-11-19,Sewing thread - white,675,0,35,640,cone,200,synthetic
+IT-00080,2026-11-20,Sewing thread - white,640,0,38,602,cone,200,synthetic
+IT-00081,2026-10-29,Sewing thread - navy,260,62,22,300,cone,150,synthetic
+IT-00082,2026-10-30,Sewing thread - navy,300,0,33,267,cone,150,synthetic
+IT-00083,2026-10-31,Sewing thread - navy,267,0,30,237,cone,150,synthetic
+IT-00084,2026-11-02,Sewing thread - navy,237,135,24,348,cone,150,synthetic
+IT-00085,2026-11-03,Sewing thread - navy,348,105,22,431,cone,150,synthetic
+IT-00086,2026-11-04,Sewing thread - navy,431,0,20,411,cone,150,synthetic
+IT-00087,2026-11-05,Sewing thread - navy,411,0,29,382,cone,150,synthetic
+IT-00088,2026-11-06,Sewing thread - navy,382,0,24,358,cone,150,synthetic
+IT-00089,2026-11-07,Sewing thread - navy,358,0,29,329,cone,150,synthetic
+IT-00090,2026-11-09,Sewing thread - navy,329,135,20,444,cone,150,synthetic
+IT-00091,2026-11-10,Sewing thread - navy,444,0,24,420,cone,150,synthetic
+IT-00092,2026-11-11,Sewing thread - navy,420,92,20,492,cone,150,synthetic
+IT-00093,2026-11-12,Sewing thread - navy,492,0,21,471,cone,150,synthetic
+IT-00094,2026-11-13,Sewing thread - navy,471,121,27,565,cone,150,synthetic
+IT-00095,2026-11-14,Sewing thread - navy,565,0,19,546,cone,150,synthetic
+IT-00096,2026-11-16,Sewing thread - navy,546,0,29,517,cone,150,synthetic
+IT-00097,2026-11-17,Sewing thread - navy,517,70,27,560,cone,150,synthetic
+IT-00098,2026-11-18,Sewing thread - navy,560,0,21,539,cone,150,synthetic
+IT-00099,2026-11-19,Sewing thread - navy,539,61,26,574,cone,150,synthetic
+IT-00100,2026-11-20,Sewing thread - navy,574,0,23,551,cone,150,synthetic
+IT-00101,2026-10-29,Zipper 18cm,6316,2497,703,8110,piece,3000,synthetic
+IT-00102,2026-10-30,Zipper 18cm,8110,0,598,7512,piece,3000,synthetic
+IT-00103,2026-10-31,Zipper 18cm,7512,1212,460,8264,piece,3000,synthetic
+IT-00104,2026-11-02,Zipper 18cm,8264,0,519,7745,piece,3000,synthetic
+IT-00105,2026-11-03,Zipper 18cm,7745,0,552,7193,piece,3000,synthetic
+IT-00106,2026-11-04,Zipper 18cm,7193,0,510,6683,piece,3000,synthetic
+IT-00107,2026-11-05,Zipper 18cm,6683,1519,563,7639,piece,3000,synthetic
+IT-00108,2026-11-06,Zipper 18cm,7639,1724,710,8653,piece,3000,synthetic
+IT-00109,2026-11-07,Zipper 18cm,8653,0,710,7943,piece,3000,synthetic
+IT-00110,2026-11-09,Zipper 18cm,7943,2669,532,10080,piece,3000,synthetic
+IT-00111,2026-11-10,Zipper 18cm,10080,0,529,9551,piece,3000,synthetic
+IT-00112,2026-11-11,Zipper 18cm,9551,0,597,8954,piece,3000,synthetic
+IT-00113,2026-11-12,Zipper 18cm,8954,0,705,8249,piece,3000,synthetic
+IT-00114,2026-11-13,Zipper 18cm,8249,0,551,7698,piece,3000,synthetic
+IT-00115,2026-11-14,Zipper 18cm,7698,2632,665,9665,piece,3000,synthetic
+IT-00116,2026-11-16,Zipper 18cm,9665,0,621,9044,piece,3000,synthetic
+IT-00117,2026-11-17,Zipper 18cm,9044,2385,492,10937,piece,3000,synthetic
+IT-00118,2026-11-18,Zipper 18cm,10937,1333,656,11614,piece,3000,synthetic
+IT-00119,2026-11-19,Zipper 18cm,11614,2161,594,13181,piece,3000,synthetic
+IT-00120,2026-11-20,Zipper 18cm,13181,0,11531,1650,piece,3000,synthetic
+IT-00121,2026-10-29,Buttons 4-hole,20658,0,1659,18999,piece,8000,synthetic
+IT-00122,2026-10-30,Buttons 4-hole,18999,0,1132,17867,piece,8000,synthetic
+IT-00123,2026-10-31,Buttons 4-hole,17867,5757,1174,22450,piece,8000,synthetic
+IT-00124,2026-11-02,Buttons 4-hole,22450,4492,1775,25167,piece,8000,synthetic
+IT-00125,2026-11-03,Buttons 4-hole,25167,0,1129,24038,piece,8000,synthetic
+IT-00126,2026-11-04,Buttons 4-hole,24038,0,1433,22605,piece,8000,synthetic
+IT-00127,2026-11-05,Buttons 4-hole,22605,0,1384,21221,piece,8000,synthetic
+IT-00128,2026-11-06,Buttons 4-hole,21221,0,1308,19913,piece,8000,synthetic
+IT-00129,2026-11-07,Buttons 4-hole,19913,0,1271,18642,piece,8000,synthetic
+IT-00130,2026-11-09,Buttons 4-hole,18642,0,1137,17505,piece,8000,synthetic
+IT-00131,2026-11-10,Buttons 4-hole,17505,0,1311,16194,piece,8000,synthetic
+IT-00132,2026-11-11,Buttons 4-hole,16194,0,1440,14754,piece,8000,synthetic
+IT-00133,2026-11-12,Buttons 4-hole,14754,0,1378,13376,piece,8000,synthetic
+IT-00134,2026-11-13,Buttons 4-hole,13376,0,1100,12276,piece,8000,synthetic
+IT-00135,2026-11-14,Buttons 4-hole,12276,0,1066,11210,piece,8000,synthetic
+IT-00136,2026-11-16,Buttons 4-hole,11210,0,1557,9653,piece,8000,synthetic
+IT-00137,2026-11-17,Buttons 4-hole,9653,0,1436,8217,piece,8000,synthetic
+IT-00138,2026-11-18,Buttons 4-hole,8217,0,1469,6748,piece,8000,synthetic
+IT-00139,2026-11-19,Buttons 4-hole,6748,0,1648,5100,piece,8000,synthetic
+IT-00140,2026-11-20,Buttons 4-hole,5100,0,1530,3570,piece,8000,synthetic
+IT-00141,2026-10-29,Main label,15794,3683,1255,18222,piece,6000,synthetic
+IT-00142,2026-10-30,Main label,18222,0,983,17239,piece,6000,synthetic
+IT-00143,2026-10-31,Main label,17239,0,923,16316,piece,6000,synthetic
+IT-00144,2026-11-02,Main label,16316,0,1087,15229,piece,6000,synthetic
+IT-00145,2026-11-03,Main label,15229,0,971,14258,piece,6000,synthetic
+IT-00146,2026-11-04,Main label,14258,0,914,13344,piece,6000,synthetic
+IT-00147,2026-11-05,Main label,13344,0,1098,12246,piece,6000,synthetic
+IT-00148,2026-11-06,Main label,12246,0,961,11285,piece,6000,synthetic
+IT-00149,2026-11-07,Main label,11285,0,1217,10068,piece,6000,synthetic
+IT-00150,2026-11-09,Main label,10068,0,1275,8793,piece,6000,synthetic
+IT-00151,2026-11-10,Main label,8793,0,942,7851,piece,6000,synthetic
+IT-00152,2026-11-11,Main label,7851,4488,870,11469,piece,6000,synthetic
+IT-00153,2026-11-12,Main label,11469,2654,1000,13123,piece,6000,synthetic
+IT-00154,2026-11-13,Main label,13123,0,1002,12121,piece,6000,synthetic
+IT-00155,2026-11-14,Main label,12121,0,1075,11046,piece,6000,synthetic
+IT-00156,2026-11-16,Main label,11046,0,872,10174,piece,6000,synthetic
+IT-00157,2026-11-17,Main label,10174,5341,1246,14269,piece,6000,synthetic
+IT-00158,2026-11-18,Main label,14269,4890,845,18314,piece,6000,synthetic
+IT-00159,2026-11-19,Main label,18314,3822,995,21141,piece,6000,synthetic
+IT-00160,2026-11-20,Main label,21141,0,1038,20103,piece,6000,synthetic
+IT-00161,2026-10-29,Polybag,13571,0,729,12842,piece,5000,synthetic
+IT-00162,2026-10-30,Polybag,12842,2254,871,14225,piece,5000,synthetic
+IT-00163,2026-10-31,Polybag,14225,3885,884,17226,piece,5000,synthetic
+IT-00164,2026-11-02,Polybag,17226,0,877,16349,piece,5000,synthetic
+IT-00165,2026-11-03,Polybag,16349,0,750,15599,piece,5000,synthetic
+IT-00166,2026-11-04,Polybag,15599,3843,873,18569,piece,5000,synthetic
+IT-00167,2026-11-05,Polybag,18569,0,875,17694,piece,5000,synthetic
+IT-00168,2026-11-06,Polybag,17694,0,961,16733,piece,5000,synthetic
+IT-00169,2026-11-07,Polybag,16733,4498,763,20468,piece,5000,synthetic
+IT-00170,2026-11-09,Polybag,20468,0,748,19720,piece,5000,synthetic
+IT-00171,2026-11-10,Polybag,19720,0,827,18893,piece,5000,synthetic
+IT-00172,2026-11-11,Polybag,18893,0,724,18169,piece,5000,synthetic
+IT-00173,2026-11-12,Polybag,18169,3447,1017,20599,piece,5000,synthetic
+IT-00174,2026-11-13,Polybag,20599,0,704,19895,piece,5000,synthetic
+IT-00175,2026-11-14,Polybag,19895,0,996,18899,piece,5000,synthetic
+IT-00176,2026-11-16,Polybag,18899,0,869,18030,piece,5000,synthetic
+IT-00177,2026-11-17,Polybag,18030,0,775,17255,piece,5000,synthetic
+IT-00178,2026-11-18,Polybag,17255,0,887,16368,piece,5000,synthetic
+IT-00179,2026-11-19,Polybag,16368,3825,691,19502,piece,5000,synthetic
+IT-00180,2026-11-20,Polybag,19502,0,1043,18459,piece,5000,synthetic
+IT-00181,2026-10-29,Carton box,1549,0,84,1465,piece,600,synthetic
+IT-00182,2026-10-30,Carton box,1465,471,122,1814,piece,600,synthetic
+IT-00183,2026-10-31,Carton box,1814,0,103,1711,piece,600,synthetic
+IT-00184,2026-11-02,Carton box,1711,0,111,1600,piece,600,synthetic
+IT-00185,2026-11-03,Carton box,1600,0,111,1489,piece,600,synthetic
+IT-00186,2026-11-04,Carton box,1489,0,99,1390,piece,600,synthetic
+IT-00187,2026-11-05,Carton box,1390,0,102,1288,piece,600,synthetic
+IT-00188,2026-11-06,Carton box,1288,0,124,1164,piece,600,synthetic
+IT-00189,2026-11-07,Carton box,1164,0,117,1047,piece,600,synthetic
+IT-00190,2026-11-09,Carton box,1047,482,123,1406,piece,600,synthetic
+IT-00191,2026-11-10,Carton box,1406,0,88,1318,piece,600,synthetic
+IT-00192,2026-11-11,Carton box,1318,0,104,1214,piece,600,synthetic
+IT-00193,2026-11-12,Carton box,1214,410,95,1529,piece,600,synthetic
+IT-00194,2026-11-13,Carton box,1529,0,120,1409,piece,600,synthetic
+IT-00195,2026-11-14,Carton box,1409,426,79,1756,piece,600,synthetic
+IT-00196,2026-11-16,Carton box,1756,0,77,1679,piece,600,synthetic
+IT-00197,2026-11-17,Carton box,1679,220,101,1798,piece,600,synthetic
+IT-00198,2026-11-18,Carton box,1798,0,88,1710,piece,600,synthetic
+IT-00199,2026-11-19,Carton box,1710,0,125,1585,piece,600,synthetic
+IT-00200,2026-11-20,Carton box,1585,0,82,1503,piece,600,synthetic

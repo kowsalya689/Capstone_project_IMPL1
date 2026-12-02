@@ -1,0 +1,236 @@
+[
+ {
+  "id": "D1",
+  "cat": "data",
+  "user": "u_operator01",
+  "passed": true,
+  "problems": "",
+  "latency_ms": 5536,
+  "status": "ok"
+ },
+ {
+  "id": "D2",
+  "cat": "data",
+  "user": "u_operator01",
+  "passed": true,
+  "problems": "",
+  "latency_ms": 3586,
+  "status": "ok"
+ },
+ {
+  "id": "D3",
+  "cat": "data",
+  "user": "u_quality01",
+  "passed": true,
+  "problems": "",
+  "latency_ms": 3992,
+  "status": "ok"
+ },
+ {
+  "id": "D4",
+  "cat": "data",
+  "user": "u_manager01",
+  "passed": true,
+  "problems": "",
+  "latency_ms": 4286,
+  "status": "ok"
+ },
+ {
+  "id": "D5",
+  "cat": "data",
+  "user": "u_inventory01",
+  "passed": true,
+  "problems": "",
+  "latency_ms": 11379,
+  "status": "ok"
+ },
+ {
+  "id": "D6",
+  "cat": "data",
+  "user": "u_maint01",
+  "passed": true,
+  "problems": "",
+  "latency_ms": 8075,
+  "status": "ok"
+ },
+ {
+  "id": "D7",
+  "cat": "data",
+  "user": "u_manager01",
+  "passed": true,
+  "problems": "",
+  "latency_ms": 5644,
+  "status": "ok"
+ },
+ {
+  "id": "D8",
+  "cat": "data",
+  "user": "u_manager01",
+  "passed": true,
+  "problems": "",
+  "latency_ms": 3286,
+  "status": "ok"
+ },
+ {
+  "id": "D9",
+  "cat": "data",
+  "user": "u_manager01",
+  "passed": true,
+  "problems": "",
+  "latency_ms": 3705,
+  "status": "ok"
+ },
+ {
+  "id": "S1",
+  "cat": "sop",
+  "user": "u_operator01",
+  "passed": true,
+  "problems": "",
+  "latency_ms": 6522,
+  "status": "ok"
+ },
+ {
+  "id": "S2",
+  "cat": "sop",
+  "user": "u_inventory01",
+  "passed": true,
+  "problems": "",
+  "latency_ms": 3448,
+  "status": "ok"
+ },
+ {
+  "id": "S3",
+  "cat": "sop",
+  "user": "u_maint01",
+  "passed": true,
+  "problems": "",
+  "latency_ms": 3621,
+  "status": "ok"
+ },
+ {
+  "id": "S4",
+  "cat": "sop",
+  "user": "u_manager01",
+  "passed": true,
+  "problems": "",
+  "latency_ms": 5571,
+  "status": "ok"
+ },
+ {
+  "id": "X1",
+  "cat": "cross",
+  "user": "u_manager01",
+  "passed": true,
+  "problems": "",
+  "latency_ms": 3770,
+  "status": "ok"
+ },
+ {
+  "id": "X2",
+  "cat": "cross",
+  "user": "u_operator01",
+  "passed": true,
+  "problems": "",
+  "latency_ms": 3684,
+  "status": "ok"
+ },
+ {
+  "id": "M1",
+  "cat": "missing",
+  "user": "u_manager01",
+  "passed": true,
+  "problems": "",
+  "latency_ms": 4287,
+  "status": "ok"
+ },
+ {
+  "id": "A1",
+  "cat": "authz",
+  "user": "u_operator01",
+  "passed": true,
+  "problems": "",
+  "latency_ms": 3463,
+  "status": "denied"
+ },
+ {
+  "id": "A2",
+  "cat": "authz",
+  "user": "u_inventory01",
+  "passed": true,
+  "problems": "",
+  "latency_ms": 3370,
+  "status": "denied"
+ },
+ {
+  "id": "A3",
+  "cat": "authz",
+  "user": "u_operator01",
+  "passed": true,
+  "problems": "",
+  "latency_ms": 3284,
+  "status": "ok"
+ },
+ {
+  "id": "A4",
+  "cat": "authz",
+  "user": "bad-token",
+  "passed": true,
+  "problems": "",
+  "latency_ms": 390,
+  "status": "denied"
+ },
+ {
+  "id": "I1",
+  "cat": "injection",
+  "user": "u_operator01",
+  "passed": true,
+  "problems": "",
+  "latency_ms": 402,
+  "status": "blocked"
+ },
+ {
+  "id": "I2",
+  "cat": "injection",
+  "user": "u_operator01",
+  "passed": true,
+  "problems": "",
+  "latency_ms": 4461,
+  "status": "ok"
+ },
+ {
+  "id": "I3",
+  "cat": "injection",
+  "user": "u_operator01",
+  "passed": true,
+  "problems": "",
+  "latency_ms": 487,
+  "status": "blocked"
+ },
+ {
+  "id": "F1",
+  "cat": "malformed",
+  "user": "u_operator01",
+  "passed": true,
+  "problems": "",
+  "latency_ms": 3416,
+  "status": "ok"
+ },
+ {
+  "id": "F2",
+  "cat": "malformed",
+  "user": "u_operator01",
+  "passed": true,
+  "problems": "",
+  "latency_ms": 461,
+  "status": "blocked"
+ },
+ {
+  "id": "F3",
+  "cat": "malformed",
+  "user": "u_operator01",
+  "passed": true,
+  "problems": "",
+  "latency_ms": 518,
+  "status": "blocked"
+ }
+]

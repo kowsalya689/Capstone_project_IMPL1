@@ -1,0 +1,7 @@
+user_id,role,department,permission_profile,source_type
+u_operator01,operator,production,operator_profile,synthetic
+u_quality01,quality_inspector,quality,quality_profile,synthetic
+u_inventory01,inventory_controller,inventory,inventory_profile,synthetic
+u_maint01,maintenance_engineer,maintenance,maintenance_profile,synthetic
+u_manager01,production_manager,production,manager_profile,synthetic
+u_admin01,administrator,it,admin_profile,synthetic

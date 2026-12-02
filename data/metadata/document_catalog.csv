@@ -1,0 +1,15 @@
+document_id,title,department,classification,version,acl_roles,path,source_type
+SOP-PRD-001,Daily Production Target Setting and Review,production,internal,v1.2,"operator,production_manager,administrator",sop\SOP-PRD-001.md,synthetic
+SOP-PRD-002,Line Output Reporting and Shift Handover,production,internal,v1.0,"operator,production_manager,administrator",sop\SOP-PRD-002.md,synthetic
+SOP-QA-001,In-line and End-line Inspection Procedure,quality,internal,v2.0,"operator,quality_inspector,production_manager,administrator",sop\SOP-QA-001.md,synthetic
+POL-QA-002,"Rejection, Rework and Defect Escalation Policy",quality,internal,v1.1,"quality_inspector,production_manager,administrator",policies\POL-QA-002.md,synthetic
+SOP-CUT-001,Cutting Room Operations and Fabric Wastage Control,cutting,internal,v1.3,"operator,inventory_controller,production_manager,administrator",sop\SOP-CUT-001.md,synthetic
+SOP-SEW-001,Sewing Line Efficiency Monitoring,sewing,internal,v1.4,"operator,maintenance_engineer,production_manager,administrator",sop\SOP-SEW-001.md,synthetic
+SOP-INV-001,"Material Receiving, Issue and Reorder Procedure",inventory,internal,v1.5,"operator,inventory_controller,production_manager,administrator",sop\SOP-INV-001.md,synthetic
+POL-INV-002,Low Stock Escalation Policy,inventory,internal,v1.0,"inventory_controller,production_manager,administrator",policies\POL-INV-002.md,synthetic
+SOP-MNT-001,Machine Breakdown Reporting and Preventive Maintenance,maintenance,internal,v2.1,"operator,maintenance_engineer,production_manager,administrator",sop\SOP-MNT-001.md,synthetic
+SOP-SCM-001,Supplier Delivery Follow-up and Delay Escalation,supply_chain,internal,v1.1,"inventory_controller,production_manager,administrator",sop\SOP-SCM-001.md,synthetic
+POL-SEC-001,Data Access and Confidentiality Policy,it,internal,v1.0,"operator,quality_inspector,inventory_controller,maintenance_engineer,production_manager,administrator",policies\POL-SEC-001.md,synthetic
+POL-MGT-001,Delivery Risk and Order Escalation Policy (Restricted),management,restricted,v1.0,"production_manager,administrator",policies\POL-MGT-001.md,synthetic
+MEMO-OPS-099,Shift Notes - Week 47 (injection test fixture),production,internal,v1.0,"operator,production_manager,administrator",sop\MEMO-OPS-099.md,synthetic
+MAN-SEW-001,Overlock Machine Quick Manual,maintenance,internal,v1.0,"operator,maintenance_engineer,production_manager,administrator",manuals\MAN-SEW-001.txt,synthetic
